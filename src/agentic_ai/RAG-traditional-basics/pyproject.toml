@@ -1,0 +1,37 @@
+[project]
+name = "rag-traditional-basics"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Kaartik Arora", email = "kaartikarora0001@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "chromadb>=1.5.9",
+    "docx2txt>=0.9",
+    "faiss-cpu>=1.16.0",
+    "ipykernel>=7.4.0",
+    "jq>=1.13.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.8.5",
+    "langchain-text-splitters>=1.2.0",
+    "langgraph>=1.2.24",
+    "openpyxl>=3.1.5",
+    "pymupdf>=2.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "typesense>=2.2.0",
+    "unstructured>=0.27.38",
+]
+
+[project.scripts]
+rag-traditional-basics = "rag_traditional_basics:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
